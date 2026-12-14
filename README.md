@@ -1,4 +1,12 @@
-// hello.js - my first program
-console.log ("Hello!");
-console.log ("My name is Diana");
-console.log("By the end of the year 38");
+const firstName = "Diana";
+const city = "Gori";
+let age = 38;
+let sessionsDone = 1;
+const isStudent = true;
+sessionsDone = sessionsDone +1;
+console.log (`Hi, I am ${firstName} from ${city}.`);
+console.log (`I am ${age} years old and finished ${sessionsDone} sessions.`);
+console.log (`Student: ${isStudent}`);
+console.log(typeof firstName);
+console.log(typeof age);
+console.log(typeof isStudent);
